@@ -13,7 +13,7 @@ Adaptive K-12 learning platform that uses ML to personalize instruction in real 
 AI and digital transformation for governments, enterprises, and communities across the Western Hemisphere.
 
 **[HUBVERY](https://www.hubvery.com)**
-Autonomous drone and robotics infrastructure for last-mile delivery.
+The Orchestration Layer for the Age of Physical AI
 
 **[AI Corridor of the Americas](https://www.racefor.ai/aicorridor)**
 Cross-border AI ecosystem connecting innovators, institutions, and capital across the hemisphere.
