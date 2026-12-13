@@ -37,7 +37,13 @@ MBA · Deep Learning · Virtual Teaching · Blockchain
 
 ## Open to
 
-Actively expanding across the AI Corridor of the Americas. Pilot programs in K-12 and government AI are open now. LevelShip and HUBVERY are raising. If any of this is your space, reach out directly at castroquiles.com
+Actively expanding across the AI Corridor of the Americas.
+
+Pilot programs in K-12 education and government AI are now open.
+
+We are also working with LevelShip and HUBVERY as they advance their respective growth and capital-raising initiatives.
+
+For strategic partnerships and business development inquiries, visit castroquiles.com.
 
 ---
 
