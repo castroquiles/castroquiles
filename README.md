@@ -7,11 +7,11 @@ Entrepreneur, AI strategist, author (*Dismantled*), and builder working across A
 * **Emerging Rule / LevelShip & GENIA Americas:** AI-driven K-12 education and regional digital transformation across the Western Hemisphere.
 
 ### Selected Public Repositories
-* [`corredor-ai`](https://github.com/castroquiles/corredor-ai) — Opportunity navigation across the AI Corridor of the Americas.
-* [`glapagos`](https://github.com/castroquiles/glapagos) — Global Laboratory work and related systems.
+* [`corredor-ai`](https://github.com/GENIA-Americas/ai-corridor-of-the-americas) — Opportunity navigation across the AI Corridor of the Americas.
+* [`glapagos`](https://github.com/GENIA-Americas/Glapagos-Backend) — Global Laboratory work and related systems.
 * [`HeatWatch`](https://github.com/castroquiles/HeatWatch) — Open-source urban heat monitoring/analysis.
 * [`plan-puerto-rico`](https://github.com/castroquiles/plan-puerto-rico) — Open civic/regional collaboration tools.
-* [`dismantled-simulations`](https://github.com/castroquiles/dismantled-simulations) — Simulations connected to *Dismantled*.
+* [`dismantled-simulations`](https://github.com/castroquiles/dismantled-mindset-sim) — Simulations connected to *Dismantled*.
 
 ### Links & Background
 * Websites: [castroquiles.com](https://www.castroquiles.com/) · [fcquiles.com](https://www.fcquiles.com/) · [LinkedIn](https://www.linkedin.com/in/felipecastroquiles/)
