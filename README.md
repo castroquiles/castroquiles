@@ -11,7 +11,7 @@ Entrepreneur, AI strategist, author (*Dismantled*), and builder working across A
 * [`glapagos`](https://github.com/castroquiles/glapagos) — Global Laboratory work and related systems.
 * [`HeatWatch`](https://github.com/castroquiles/HeatWatch) — Open-source urban heat monitoring/analysis.
 * [`plan-puerto-rico`](https://github.com/castroquiles/plan-puerto-rico) — Open civic/regional collaboration tools.
-* [`dismantled-simulations`](https://github.com/castroquiles/dismantled-simulations) — Simulations connected to *Dismantled*.
+* [`dismantled-simulations`](https://github.com/castroquiles/dismantled-mindset-sim) — Simulations connected to *Dismantled*.
 
 ### Links & Background
 * Websites: [castroquiles.com](https://www.castroquiles.com/) · [fcquiles.com](https://www.fcquiles.com/) · [LinkedIn](https://www.linkedin.com/in/felipecastroquiles/)
