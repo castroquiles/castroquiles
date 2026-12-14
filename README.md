@@ -1,50 +1,18 @@
-# Felipe Castro Quiles
+# Felipe Castro Quiles (`@castroquiles`)
 
-AI founder building EdTech, AI transformation, and drone logistics across the Americas — with deployments across governments, classrooms, and supply chains in 10+ countries.
+Entrepreneur, AI strategist, author (*Dismantled*), and builder working across AI systems, autonomous/drone logistics, EdTech, and civic/regional infrastructure across the Americas.
 
----
+### Organizations & Active Engineering
+* **HUBVERY (`@HUBVERY-platform`):** Building dispatch, orchestration, SDK, and G.A.B.R.I.E.L. platform engines (`hubvery-node-engine`, `orchestrated-node-engine`, `gabriel-ai-api`, `hubvery-fleet-sdk`).
+* **Emerging Rule / LevelShip & GENIA Americas:** AI-driven K-12 education and regional digital transformation across the Western Hemisphere.
 
-## Currently building
+### Selected Public Repositories
+* [`corredor-ai`](https://github.com/castroquiles/corredor-ai) — Opportunity navigation across the AI Corridor of the Americas.
+* [`glapagos`](https://github.com/castroquiles/glapagos) — Global Laboratory work and related systems.
+* [`HeatWatch`](https://github.com/castroquiles/HeatWatch) — Open-source urban heat monitoring/analysis.
+* [`plan-puerto-rico`](https://github.com/castroquiles/plan-puerto-rico) — Open civic/regional collaboration tools.
+* [`dismantled-simulations`](https://github.com/castroquiles/dismantled-simulations) — Simulations connected to *Dismantled*.
 
-**[Emerging Rule / LevelShip](https://www.emergingrule.com)**
-Adaptive K-12 learning platform that uses ML to personalize instruction in real time.
-
-**[GENIA Americas](https://www.racefor.ai)**
-AI and digital transformation for governments, enterprises, and communities across the Western Hemisphere.
-
-**[HUBVERY](https://www.hubvery.com)**
-The Orchestration Layer for the Age of Physical AI
-
-**[AI Corridor of the Americas](https://www.racefor.ai/aicorridor)**
-Cross-border AI ecosystem connecting innovators, institutions, and capital across the hemisphere.
-
-**[Dismantled: A Theory of Broken Mindsets—A Blueprint of Infinite Futures](https://dismantled.ai)**
-A call to reclaim the most powerful tool you possess—your mind.
-
----
-
-## Background
-
-Forbes AI Executive Advisory Board · DevNetwork AI/ML Advisory Board · Virtual Educa Global Congress
-
-Singularity University Fellow (NASA Ames) · NVIDIA AI Inception · 1776 · NYU StartED · IEEE Planet Positive 2030
-
-Top 30 Innovator at SVIEF — selected twice.
-
-MBA · Deep Learning · Virtual Teaching · Blockchain
-
----
-
-## Open to
-
-Actively expanding across the AI Corridor of the Americas.
-
-Pilot programs in K-12 education and government AI are now open.
-
-We are also working with LevelShip and HUBVERY as they advance their respective growth and capital-raising initiatives.
-
-For strategic partnerships and business development inquiries, visit castroquiles.com.
-
----
-
-[castroquiles.com](https://www.castroquiles.com) · [LinkedIn](https://www.linkedin.com/in/felipecastroquiles/)
+### Links & Background
+* Websites: [castroquiles.com](https://www.castroquiles.com/) · [fcquiles.com](https://www.fcquiles.com/) · [LinkedIn](https://www.linkedin.com/in/felipecastroquiles/)
+* Background & roles: Founder across HUBVERY, Emerging Rule, RaceFor.AI, and Glápagos; Singularity University Fellow; DevNetwork AI/ML Advisory Board; Forbes AI Executive Board.
