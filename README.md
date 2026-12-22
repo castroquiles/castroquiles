@@ -4,8 +4,8 @@ AI founder working across EdTech, regional digital transformation, and drone log
 
 ## Organizations & Focus
 - **HUBVERY (`@HUBVERY-platform`)**: Dispatch, orchestration, SDK, and G.A.B.R.I.E.L. platform engines (`hubvery-node-engine`, `orchestrated-node-engine`, `gabriel-ai-api`, `hubvery-fleet-sdk`).
-- **Emerging Rule / LevelShip**: Separate from GENIA Americas; AI-driven K-12 education and regional digital transformation.
-- **GENIA Americas**: Separate from Emerging Rule / LevelShip; regional digital transformation and AI initiatives across the Western Hemisphere.
+- **Emerging Rule / LevelShip**: AI-driven K-12 education and regional digital transformation.
+- **GENIA Americas**: Regional digital transformation and AI initiatives across the Western Hemisphere.
 
 ## Links
 - Web: https://www.castroquiles.com
