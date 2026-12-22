@@ -1,19 +1,18 @@
-# Felipe Castro Quiles (`@castroquiles`)
+# Felipe Castro Quiles
 
-Entrepreneur, AI strategist, author (*Dismantled*), and builder working across AI systems, autonomous/drone logistics, EdTech, and civic/regional infrastructure across the Americas.
+Builder working on AI systems, autonomous logistics, education infrastructure, and regional digital initiatives across the Americas.
 
-### Organizations & Active Engineering
-- **[HUBVERY (`@HUBVERY-platform`)](https://github.com/HUBVERY-platform):** Building dispatch, orchestration, SDK, and G.A.B.R.I.E.L. platform engines (`hubvery-node-engine`, `orchestrated-node-engine`, `gabriel-ai-api`, `hubvery-fleet-sdk`).
-- **[Emerging Rule](https://github.com/Emerging-Rule) / LevelShip:** AI-driven K-12 education and regional digital transformation (separate organization from GENIA Americas).
-- **[GENIA Americas](https://github.com/GENIA-Americas):** Regional digital transformation and AI initiatives across the Western Hemisphere (separate organization from Emerging Rule / LevelShip).
+## Organizations
+- **HUBVERY (`@HUBVERY-platform`)**: Dispatch, orchestration, SDK, and G.A.B.R.I.E.L. platform engines (`hubvery-node-engine`, `orchestrated-node-engine`, `gabriel-ai-api`, `hubvery-fleet-sdk`).
+- **Emerging Rule / LevelShip**: K-12 education and regional digital transformation (independent of GENIA Americas).
+- **GENIA Americas**: Regional digital transformation and AI initiatives across the Western Hemisphere (independent of Emerging Rule / LevelShip).
 
-### Selected Public Repositories
-- [`corredor-ai`](https://github.com/GENIA-Americas/ai-corridor-of-the-americas) — Opportunity navigation across the AI Corridor of the Americas.
-- [`glapagos`](https://github.com/GENIA-Americas/Glapagos-Backend) — Global Laboratory work and related systems.
-- [`HeatWatch`](https://github.com/castroquiles/HeatWatch) — Open-source urban heat monitoring/analysis.
-- [`plan-puerto-rico`](https://github.com/castroquiles/plan-puerto-rico) — Open civic/regional collaboration tools.
-- [`dismantled-simulations`](https://github.com/castroquiles/dismantled-mindset-sim) — Simulations connected to *Dismantled*.
+## Selected Repositories
+- [`corredor-ai`](https://github.com/GENIA-Americas/ai-corridor-of-the-americas) — Opportunity index for the AI Corridor of the Americas.
+- [`glapagos`](https://github.com/GENIA-Americas/Glapagos-Backend) — Backend services for Glápagos.
+- [`HeatWatch`](https://github.com/castroquiles/HeatWatch) — Urban heat analysis tooling.
+- [`plan-puerto-rico`](https://github.com/castroquiles/plan-puerto-rico) — Civic and regional planning repository.
+- [`dismantled-simulations`](https://github.com/castroquiles/dismantled-mindset-sim) — Simulations accompanying *Dismantled*.
 
-### Links & Background
-- Websites: [castroquiles.com](https://www.castroquiles.com/) · [fcquiles.com](https://www.fcquiles.com/) · [LinkedIn](https://www.linkedin.com/in/felipecastroquiles/)
-- Background & roles: Founder across HUBVERY, Emerging Rule, RaceFor.AI, and Glápagos; Singularity University Fellow; DevNetwork AI/ML Advisory Board; Forbes AI Executive Board.
+## Links
+- [castroquiles.com](https://www.castroquiles.com/) · [fcquiles.com](https://www.fcquiles.com/) · [LinkedIn](https://www.linkedin.com/in/felipecastroquiles/)
